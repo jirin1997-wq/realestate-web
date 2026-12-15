@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T17:14:34.763Z",
+  "updated_at": "2026-12-15T21:35:48.308Z",
   "snapshots": [
     {
       "city": "brno",
@@ -59463,6 +59463,573 @@
       "median_price": 8490000,
       "sample_size": 2291,
       "snapshot_date": "2026-12-14"
+    },
+    {
+      "city": "brno",
+      "district": "Brno",
+      "listing_type": "byt",
+      "median_price_per_m2": 158685,
+      "median_price": 8036389,
+      "sample_size": 445,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Bohunice",
+      "listing_type": "byt",
+      "median_price_per_m2": 138043,
+      "median_price": 7325000,
+      "sample_size": 86,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Bosonohy",
+      "listing_type": "byt",
+      "median_price_per_m2": 136153,
+      "median_price": 7990000,
+      "sample_size": 24,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Brněnské Ivanovice",
+      "listing_type": "byt",
+      "median_price_per_m2": 122517,
+      "median_price": 4775000,
+      "sample_size": 12,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Bystrc",
+      "listing_type": "byt",
+      "median_price_per_m2": 129024,
+      "median_price": 7495000,
+      "sample_size": 163,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Černá Pole",
+      "listing_type": "byt",
+      "median_price_per_m2": 122727,
+      "median_price": 7990000,
+      "sample_size": 113,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Černovice",
+      "listing_type": "byt",
+      "median_price_per_m2": 119700,
+      "median_price": 6755000,
+      "sample_size": 110,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Chrlice",
+      "listing_type": "byt",
+      "median_price_per_m2": 112223,
+      "median_price": 7840000,
+      "sample_size": 14,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Dolní Heršpice",
+      "listing_type": "byt",
+      "median_price_per_m2": 140833,
+      "median_price": 5938800,
+      "sample_size": 5,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Holásky",
+      "listing_type": "byt",
+      "median_price_per_m2": 138629,
+      "median_price": 9723000,
+      "sample_size": 9,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Horní Heršpice",
+      "listing_type": "byt",
+      "median_price_per_m2": 145273,
+      "median_price": 7023000,
+      "sample_size": 50,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Husovice",
+      "listing_type": "byt",
+      "median_price_per_m2": 149442,
+      "median_price": 5700000,
+      "sample_size": 128,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Ivanovice",
+      "listing_type": "byt",
+      "median_price_per_m2": 75172,
+      "median_price": 10900000,
+      "sample_size": 2,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Jehnice",
+      "listing_type": "byt",
+      "median_price_per_m2": 151807,
+      "median_price": 12600000,
+      "sample_size": 5,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Jundrov",
+      "listing_type": "byt",
+      "median_price_per_m2": 112951,
+      "median_price": 9333500,
+      "sample_size": 14,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Kníničky",
+      "listing_type": "byt",
+      "median_price_per_m2": 135679,
+      "median_price": 11174000,
+      "sample_size": 25,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Kohoutovice",
+      "listing_type": "byt",
+      "median_price_per_m2": 130750,
+      "median_price": 7890000,
+      "sample_size": 71,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Komárov",
+      "listing_type": "byt",
+      "median_price_per_m2": 134957,
+      "median_price": 11340000,
+      "sample_size": 58,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Komín",
+      "listing_type": "byt",
+      "median_price_per_m2": 135286,
+      "median_price": 7545000,
+      "sample_size": 44,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Královo Pole",
+      "listing_type": "byt",
+      "median_price_per_m2": 134848,
+      "median_price": 7750000,
+      "sample_size": 149,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Lesná",
+      "listing_type": "byt",
+      "median_price_per_m2": 131167,
+      "median_price": 6940000,
+      "sample_size": 83,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Líšeň",
+      "listing_type": "byt",
+      "median_price_per_m2": 129800,
+      "median_price": 7150000,
+      "sample_size": 91,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Maloměřice",
+      "listing_type": "byt",
+      "median_price_per_m2": 155232,
+      "median_price": 7800000,
+      "sample_size": 28,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Medlánky",
+      "listing_type": "byt",
+      "median_price_per_m2": 148750,
+      "median_price": 8700000,
+      "sample_size": 13,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-město",
+      "listing_type": "byt",
+      "median_price_per_m2": 132586,
+      "median_price": 7690000,
+      "sample_size": 7,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Mokrá Hora",
+      "listing_type": "byt",
+      "median_price_per_m2": 97857,
+      "median_price": 13700000,
+      "sample_size": 1,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Nový Lískovec",
+      "listing_type": "byt",
+      "median_price_per_m2": 128367,
+      "median_price": 6990000,
+      "sample_size": 43,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Obřany",
+      "listing_type": "byt",
+      "median_price_per_m2": 105820,
+      "median_price": 6474363,
+      "sample_size": 10,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Pisárky",
+      "listing_type": "byt",
+      "median_price_per_m2": 184643,
+      "median_price": 7800000,
+      "sample_size": 9,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Ponava",
+      "listing_type": "byt",
+      "median_price_per_m2": 128871,
+      "median_price": 7605000,
+      "sample_size": 87,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Řečkovice",
+      "listing_type": "byt",
+      "median_price_per_m2": 124468,
+      "median_price": 6890000,
+      "sample_size": 75,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Sadová",
+      "listing_type": "byt",
+      "median_price_per_m2": 156125,
+      "median_price": 12490000,
+      "sample_size": 9,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-sever",
+      "listing_type": "byt",
+      "median_price_per_m2": 147860,
+      "median_price": 6882000,
+      "sample_size": 8,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Slatina",
+      "listing_type": "byt",
+      "median_price_per_m2": 125254,
+      "median_price": 7405000,
+      "sample_size": 91,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Soběšice",
+      "listing_type": "byt",
+      "median_price_per_m2": 166316,
+      "median_price": 16299000,
+      "sample_size": 1,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Staré Brno",
+      "listing_type": "byt",
+      "median_price_per_m2": 130159,
+      "median_price": 7932760,
+      "sample_size": 109,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Starý Lískovec",
+      "listing_type": "byt",
+      "median_price_per_m2": 131088,
+      "median_price": 7490000,
+      "sample_size": 62,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Stránice",
+      "listing_type": "byt",
+      "median_price_per_m2": 178771,
+      "median_price": 23800000,
+      "sample_size": 12,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-střed",
+      "listing_type": "byt",
+      "median_price_per_m2": 147283,
+      "median_price": 12195000,
+      "sample_size": 2,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Štýřice",
+      "listing_type": "byt",
+      "median_price_per_m2": 119091,
+      "median_price": 6850000,
+      "sample_size": 75,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Trnitá",
+      "listing_type": "byt",
+      "median_price_per_m2": 145193,
+      "median_price": 7708500,
+      "sample_size": 142,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Tuřany",
+      "listing_type": "byt",
+      "median_price_per_m2": 128889,
+      "median_price": 11600000,
+      "sample_size": 28,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Útěchov",
+      "listing_type": "byt",
+      "median_price_per_m2": 136859,
+      "median_price": 8690000,
+      "sample_size": 2,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Veveří",
+      "listing_type": "byt",
+      "median_price_per_m2": 121802,
+      "median_price": 9900000,
+      "sample_size": 133,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Žabovřesky",
+      "listing_type": "byt",
+      "median_price_per_m2": 141772,
+      "median_price": 7990000,
+      "sample_size": 95,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Zábrdovice",
+      "listing_type": "byt",
+      "median_price_per_m2": 144569,
+      "median_price": 5735146,
+      "sample_size": 564,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Žebětín",
+      "listing_type": "byt",
+      "median_price_per_m2": 132621,
+      "median_price": 8070000,
+      "sample_size": 166,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Brno-Židenice",
+      "listing_type": "byt",
+      "median_price_per_m2": 120000,
+      "median_price": 6490000,
+      "sample_size": 255,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": "Jihomoravský kraj",
+      "listing_type": "byt",
+      "median_price_per_m2": 131407,
+      "median_price": 7590000,
+      "sample_size": 90,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "brno",
+      "district": null,
+      "listing_type": "byt",
+      "median_price_per_m2": 134696,
+      "median_price": 7430000,
+      "sample_size": 3818,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "praha",
+      "district": "Hlavní město Praha",
+      "listing_type": "byt",
+      "median_price_per_m2": 179462,
+      "median_price": 9999000,
+      "sample_size": 55,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "praha",
+      "district": null,
+      "listing_type": "byt",
+      "median_price_per_m2": 163455,
+      "median_price": 9000000,
+      "sample_size": 15387,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "praha",
+      "district": "Praha",
+      "listing_type": "byt",
+      "median_price_per_m2": 165659,
+      "median_price": 8850000,
+      "sample_size": 47,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "praha",
+      "district": "Praha 1",
+      "listing_type": "byt",
+      "median_price_per_m2": 225000,
+      "median_price": 16700000,
+      "sample_size": 421,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "praha",
+      "district": "Praha 10",
+      "listing_type": "byt",
+      "median_price_per_m2": 155738,
+      "median_price": 8499000,
+      "sample_size": 2267,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "praha",
+      "district": "Praha 2",
+      "listing_type": "byt",
+      "median_price_per_m2": 192260,
+      "median_price": 13124890,
+      "sample_size": 578,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "praha",
+      "district": "Praha 3",
+      "listing_type": "byt",
+      "median_price_per_m2": 178000,
+      "median_price": 9800000,
+      "sample_size": 1013,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "praha",
+      "district": "Praha 4",
+      "listing_type": "byt",
+      "median_price_per_m2": 151957,
+      "median_price": 8500000,
+      "sample_size": 2809,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "praha",
+      "district": "Praha 5",
+      "listing_type": "byt",
+      "median_price_per_m2": 164342,
+      "median_price": 9710000,
+      "sample_size": 2652,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "praha",
+      "district": "Praha 6",
+      "listing_type": "byt",
+      "median_price_per_m2": 165915,
+      "median_price": 9894500,
+      "sample_size": 986,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "praha",
+      "district": "Praha 7",
+      "listing_type": "byt",
+      "median_price_per_m2": 188904,
+      "median_price": 10990000,
+      "sample_size": 546,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "praha",
+      "district": "Praha 8",
+      "listing_type": "byt",
+      "median_price_per_m2": 166476,
+      "median_price": 9445000,
+      "sample_size": 1717,
+      "snapshot_date": "2026-12-15"
+    },
+    {
+      "city": "praha",
+      "district": "Praha 9",
+      "listing_type": "byt",
+      "median_price_per_m2": 155060,
+      "median_price": 8490000,
+      "sample_size": 2296,
+      "snapshot_date": "2026-12-15"
     }
   ]
 }
